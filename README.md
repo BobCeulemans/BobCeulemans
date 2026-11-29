@@ -14,10 +14,14 @@ The goal is simple: **ask better questions, understand the numbers, and make you
 
 Explore the project, try the app, or share an idea. Feedback and contributions are welcome.
 
-## ♡ Support my work
+[Tickertwister support](https://support.tickertwister.com/en/support/) · [Privacy policy](https://support.tickertwister.com/en/privacy/)
 
-If you find my work useful, [visit my GitHub Sponsors page](https://github.com/sponsors/BobCeulemans) to read my story and support ongoing development, one-time or monthly.
+<a name="-support-my-work"></a>
 
-Support is entirely optional. My open-source apps remain available to everyone, without sponsor-only features or promised services.
+## ♡ Sponsor my work
+
+If you find my work useful, you can [sponsor me on GitHub Sponsors](https://github.com/sponsors/BobCeulemans) with a one-time or monthly contribution.
+
+Sponsorship is entirely optional. My open-source apps remain available to everyone, without sponsor-only features or promised services.
 
 ### Bob Ceulemans, MD
