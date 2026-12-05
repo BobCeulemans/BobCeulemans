@@ -8,7 +8,7 @@ I build apps I want to use myself and share them so others can explore, learn, a
 
 ## 🔎 Check out ...
 
-[**Tickertwister Desktop**](https://github.com/BobCeulemans/tickertwister-desktop) is my open-source financial research workspace for macOS. It brings together company analysis, valuation scenarios, and your own investment research, with an interface in seven languages and optional AI interpretation.
+[**Tickertwister Desktop**](https://github.com/BobCeulemans/tickertwister-desktop) is an open-source financial research workspace for macOS. It brings together company analysis, valuation scenarios, and your own investment research, with an interface in seven languages and optional AI interpretation.
 
 The goal is simple: **ask better questions, understand the numbers, and make your assumptions explicit.**
 
@@ -18,10 +18,10 @@ Explore the project, try the app, or share an idea. Feedback and contributions a
 
 <a name="-support-my-work"></a>
 
-## ♡ Sponsor my work
+## ♡ Sponsorship
 
-If you find my work useful, you can [sponsor me on GitHub Sponsors](https://github.com/sponsors/BobCeulemans) with a one-time or monthly contribution.
+One-time and monthly contributions support the open-source projects featured here. [Sponsor on GitHub](https://github.com/sponsors/BobCeulemans).
 
-Sponsorship is entirely optional. My open-source apps remain available to everyone, without sponsor-only features or promised services.
+Sponsorship is entirely optional. The open-source apps remain available to everyone, without sponsor-only features or promised services.
 
 ### Bob Ceulemans, MD
